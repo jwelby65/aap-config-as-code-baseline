@@ -2,7 +2,7 @@
 # This playbook is designed to be run locally, setting up the necessary configuration in order to run the configuration as code playbooks from Ansible Automation Platform
 # It is our solution to the chicken and egg problem of needing to have the configuration as code playbooks already deployed in order to deploy them.
 - name: Deploy AAP Infrastructure Configuration
-  hosts: localhost
+  hosts: https://aap-aap-operator.apps.127.0.0.1.nip.io/
   gather_facts: false
   vars_files:
     - vars/main.yml
